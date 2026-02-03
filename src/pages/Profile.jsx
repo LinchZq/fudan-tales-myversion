@@ -297,6 +297,7 @@ export default function Profile() {
                 onNavigate={(key) => {
                     if (key === "atlas") navigate("/atlas");
                     if (key === "me") navigate("/me");
+                    if (key === "sleep") navigate("/sleep");
                     // Add other navigation logic
                 }}
             />
